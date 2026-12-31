@@ -5,7 +5,7 @@ namespace TSJIPPY\POSITIONALACCOUNTS;
 /**
  * Plugin Name:          Tsjippy Positional Account
  * Description:          This plugin adds the folowing benefits: * Roles and permissions can be added to a function and not to a person * Content can be published by a person. * When another user takes on the function you link his account to the positional account so they immideate access to all content and permissions of the old person.
- * Version:              10.8.6
+ * Version:              10.8.7
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
